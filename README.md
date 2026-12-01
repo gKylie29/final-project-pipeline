@@ -32,14 +32,9 @@ The DEG analysis pipeline consists is organized into three key steps.
 -  **Step 3**
 
 **Output:**
-1. Two volcano plots, one for each dataset, illustrating the results from DESeq. The plots show the same 28742 genes that were tested in both datasets, color-coded according to significance. For dataset 1, the 23 genes consistently differentially expressed are labeled and colored in red, the 198 genes found to be differentially expressed only in dataset 1 are colored in blue, and the 28521 genes found to be non-significant are colored in gold. For dataset 2, the same 23 consistently differentially expressed genes are labeled and colored in red, the 18 genes found to be differentially expressed only in dataset 2 are colored in blue, and the 28701 genes found to be non-significant are colored in gold.
-
-2. Four tables:
-- 16 by 8 table showing the 16 genes found to be upregulated in both datasets, with their corresponding adjusted p-value from the DESeq results on dataset 1.
-- 16 by 8 table showing the 16 genes found to be upregulated in both datasets, with their corresponding adjusted p-value from the DESeq results on dataset 2.
-- 7 by 8 table showing the 7 genes found to be downregulated in both datasets, with their corresponding adjusted p-value from the DESeq results on dataset 1.
-- 7 by 8 table showing the 16 genes found to be downregulated in both datasets, with their corresponding adjusted p-value from the DESeq results on dataset 2.
-
+1. Two volcano plots, one for each dataset, that illustrates the DESeq results of the 28742 genes that were tested in both datasets, color-coded according to significance.
+ 
+2. Four tables showing the 16 genes found to be upregulated in both datasets and the 7 genes found to be downregulated in both datasets (one table for each dataset and direction combination, that includes the corresponding p-adjusted value and log2-fold change). 
 
 ## Executing the Program
 
