@@ -10,7 +10,7 @@
 ## Description of Consistent DGE Analysis Pipeline 
 **Purpose:** The purpose of this program is to identify consistently differentially expressed genes (DEGs) between dilated cardiomyopathy (DCM) and healthy (non-failing donor) groups across two independent RNA-seq datasets. 
 
-**Data:** The two RNA-seq datasets were obtained from the National Center for Biotechnology Information (NCBI) Gene Expression Omnibus (GEO) repository, with GEO accession numbers GSE1419103 and GSE116250. The five files used in this analysis are included in this repository and are listed below:
+**Data:** The two RNA-seq datasets were obtained from the National Center for Biotechnology Information (NCBI) Gene Expression Omnibus (GEO) repository, with GEO accession numbers [GSE141910](https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE141910) and [GSE116250](https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE116250). The five files used in this analysis are included in this repository and are listed below:
 
  1. Dataset 1 Series Matrix file: GSE141910_series_matrix.txt.gz
      - contains condition (DCM vs non-failing donor) associated with each sample 
