@@ -24,7 +24,7 @@
      - contains gene symbols associated with each gene ID
        
 **Organization:**
-The DEG analysis pipeline consists is organized into three key steps. 
+The consistent DEG analysis pipeline is organized into three key steps:
 - **Step 1:** Download and filter the raw counts and phenotypic data to include only DCM and non-failing donor samples. At the end of this step, the rows of the phenotypic data table match the columns of the counts data table. Specifically, each row in the counts table represents a gene ID and each column represents a sample ID. Each row in the phenotypic data table represents a sample ID and its singular column represents that sample's associated condition.
  
  - **Step 2:** Run the DESEq pipeline separately on both datasets using each set's counts and phenotypic table as inputs. First, filter to remove low count genes with less than 10 reads across all samples. Then, run DESeq() where DEGs are quantified as those having a |log2-fold change| >1.5 using an adjusted p-value < 0.05 with the Benjamin-Hochberg correction procedure as the significance level.
