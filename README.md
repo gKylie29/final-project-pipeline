@@ -36,6 +36,6 @@ The DEG analysis pipeline consists is organized into three key steps.
  
 2. Four tables showing the 16 genes found to be upregulated in both datasets and the 7 genes found to be downregulated in both datasets (one table for each dataset and direction combination, that includes the corresponding p-adjusted value and log2-fold change). 
 
-## Executing the Script
-To execute the script, type **git clone git@github.com:gKylie29/final-project-pipeline.git** into your terminal to create a copy of this repository on your local computer. Then, run **consistent-DGE-analysis-pipeline.ipynb** in an R kernel. Four libraries are needed to run the program and are loaded at the top of the script: DESeq2, tidyverse, GEOquery, and EnhancedVolcano. If not already installed, [BiocManager (at least version 3.23)](https://bioconductor.org/install/) will need to be installed to use GEOquery and EnhancedVolcano.
+## Executing the Notebook
+To execute the notebook, type **git clone git@github.com:gKylie29/final-project-pipeline.git** into your terminal to create a copy of this repository on your local computer. Then, run **consistent-DGE-analysis-pipeline.ipynb** in an R kernel. Four libraries are needed to run the program and are loaded at the top of the notebook: DESeq2, tidyverse, GEOquery, and EnhancedVolcano. If not already installed, [BiocManager (at least version 3.23)](https://bioconductor.org/install/) will need to be installed to use GEOquery and EnhancedVolcano.
 
